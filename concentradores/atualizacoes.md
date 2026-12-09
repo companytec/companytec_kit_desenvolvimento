@@ -1,6 +1,10 @@
 # Atualizações kit desenvolvimento concentradores
 Este arquivo contém todas as datas e descrições das atualizações realizadas no kit desenvolvimento da Companytec.
 
+### Versão 1.1.54 - 09/12/2026
+```
+- Atualização do simulador CBC, quando manda gravar totalizador, gera um abastecimento com total a pagar e volume zerados, só que ficava com 6 caracteres no tempo e com isso o tamanho do comando ficava errado. Deixei tempo padrão com 1234
+```
 ### Versão 1.1.53 - 26/06/2026
 ```
 - Atualização do simulador CBC, quando lia preço e estava com 2 casas decimais, respondia que estava configurado para 3.
